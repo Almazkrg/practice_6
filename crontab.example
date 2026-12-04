@@ -1,0 +1,3 @@
+# Alternative to scheduler.py: run every 5 minutes via cron.
+# Edit paths, then install with: crontab -e
+*/5 * * * * cd /path/to/batch-prediction-pipeline && /path/to/venv/bin/python batch_predict.py >> logs/batch.log 2>&1
